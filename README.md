@@ -2,6 +2,8 @@
 
 > **Kimi K3.1 Pro**（TryAllAPI 模型 ID：`kimi-k3.1-pro`）Kimi K3.1 Pro 是全新 K3.1 系列的第一个模型，也是迄今能力最强的 3 万亿级参数模型，支持 100 万上下文。K3.1 Pro 在代码、3D 创作、金融研究和其他长程 Agent 能力上的提升尤为显著。价格接口标签为「对话、思考、工具、识图」。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读基价与分组倍率，到 `POST /v1/chat/completions` 的完整接入流程。价格与分组倍率取数 **2026-11-05（北京）**，**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：本文模型 `kimi-k3.1-pro` 的实时价格、分组倍率与模型广场实操截图核验见 [tryallapi-hub 专页](https://xianyu110.github.io/tryallapi-hub/models/kimi-k3.1-pro.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** Kimi K3.1 Pro · kimi-k3.1-pro · TryAllAPI · OpenAI 兼容 · `/v1/chat/completions` · Moonshot
 
 ---
@@ -199,6 +201,7 @@ TryAllAPI 上是 **`kimi-k3.1-pro`**。请求体 `"model"` 填该字符串。
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 实测汇总（本文模型） | [tryallapi-hub · kimi-k3.1-pro](https://xianyu110.github.io/tryallapi-hub/models/kimi-k3.1-pro.html) |
 | 价格页 | [tryallapi.com/pricing](https://tryallapi.com/pricing) |
 
 价格取数 2026-11-05（北京），以页面实时为准。
